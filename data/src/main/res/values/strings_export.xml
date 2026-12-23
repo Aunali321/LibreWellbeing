@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="export_screen_time">Time with at least one app in use while the screen was on and unlocked. Apps used side by side count once.</string>
+    <string name="export_app_usage">Time one app was in use. Apps used side by side each count in full.</string>
+    <string name="export_opens">Times an app was started or returned to after another app or a dark screen. Switching screens inside an app is no new open.</string>
+    <string name="export_unlocks">Times the lock screen was dismissed.</string>
+    <string name="export_screen_activations">Times the screen turned on.</string>
+    <string name="export_coverage">Share of the elapsed day with known usage. Gaps list the rest with their reason.</string>
+</resources>

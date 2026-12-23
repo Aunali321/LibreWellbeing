@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_collection">Usage collection</string>
+    <string name="channel_collection_description">Shown while screen time is being recorded.</string>
+    <string name="channel_recap">Daily recap</string>
+    <string name="channel_recap_description">A daily summary of your screen time.</string>
+    <string name="collection_title">Recording screen time</string>
+    <string name="collection_text">Your history stays on this device.</string>
+    <string name="collection_pause">Pause</string>
+    <string name="recap_title_today">%1$s of screen time today</string>
+    <string name="recap_title_yesterday">%1$s of screen time yesterday</string>
+    <string name="recap_title_day">%1$s: %2$s of screen time</string>
+    <plurals name="recap_opens">
+        <item quantity="one">%1$d app open.</item>
+        <item quantity="other">%1$d app opens.</item>
+    </plurals>
+    <string name="recap_most_used">Most used: %1$s, %2$s.</string>
+    <string name="recap_partial">Some usage is missing, so the total may be higher.</string>
+</resources>
