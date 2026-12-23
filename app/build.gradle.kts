@@ -14,8 +14,19 @@ android {
         versionCode = 1
         versionName = "1.0"
     }
+    signingConfigs {
+        providers.environmentVariable("KEYSTORE_FILE").orNull?.let { keystore ->
+            create("release") {
+                storeFile = file(keystore)
+                storePassword = providers.environmentVariable("KEYSTORE_PASSWORD").get()
+                keyAlias = "release"
+                keyPassword = storePassword
+            }
+        }
+    }
     buildTypes {
         release {
+            signingConfig = signingConfigs.findByName("release")
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")

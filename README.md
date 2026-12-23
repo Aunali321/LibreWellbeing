@@ -31,6 +31,12 @@ Requires JDK 17 and Android SDK Platform 37.2. The SDK location belongs in `loca
 
 Compiler and lint warnings fail the build. Minimum Android version is 13 (API 33).
 
+## Release
+
+Set `versionName` and raise `versionCode` in `app/build.gradle.kts`, then push a matching tag such as `v1.0`. GitHub Actions builds, signs and publishes the APK.
+
+The workflow needs two repository secrets: `KEYSTORE_BASE64` and `KEYSTORE_PASSWORD`.
+
 ## License
 
 Apache 2.0, see [LICENSE](LICENSE). The bundled Google Sans Flex font is under the [SIL Open Font License](licenses/GoogleSansFlex-OFL.txt). Icons are Material Symbols, Apache 2.0.
