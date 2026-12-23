@@ -4,6 +4,8 @@
 
 A digital wellbeing app for Android that keeps all usage data on the device. Kotlin, Jetpack Compose and Material 3 Expressive.
 
+![Timeline, statistics, patterns, insights, app details and settings](.github/screenshots.webp)
+
 - Timeline of every day: each use and each break, exact to the second, with a 24 hour ribbon
 - Statistics by week or day: usage, app opens and unlocks, with an app ranking and patterns
 - Pause recording, pause during calls, exclude apps, delete history
